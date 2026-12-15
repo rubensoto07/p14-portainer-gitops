@@ -1,6 +1,6 @@
 services:
   web:
-    image: nginx:1.28-alpine
+    image: nginx:alpine
     container_name: web_gitops
     restart: unless-stopped
     ports:
