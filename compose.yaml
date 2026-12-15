@@ -1,0 +1,7 @@
+services:
+  web:
+    image: nginx:1.28-alpine
+    container_name: web_gitops
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8086:80"
